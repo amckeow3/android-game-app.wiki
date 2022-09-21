@@ -1,6 +1,6 @@
 Welcome to the Group 2 Uno Card Game App Wiki!
 
-See the app mockup here: 
+See the app mockup here: https://drive.google.com/file/d/1Ok0wrRx_QOrp9lePCBYwdDxSGWbwvHKx/view?usp=sharing
 See the app demo video here: 
 
 Team members: Kristin Pflug and Adrianna McKeown
