@@ -7,4 +7,11 @@ Team members: Kristin Pflug and Adrianna McKeown
 
 The login and registration screens were implemented using the built-in Firebase Authentication features. We decided on the email and password authentication method for simplicity. 
 
-The side drawer navigation is implemented for added convenience to both the user and for us. For the user, all the main app pages are in one place, allowing for easier navigation through the app. For us, it made handling screen transitions between fragments easier and more efficient. Instead of using multiple buttons and listeners to switch between the different fragments, we used a single switch case and the built-in method from the navigation drawer to handle menu items from the MainActivity class.
+This UNO card game is meant for two users. The cards are numbered from 0 to 9, and colored Red, Green, Yellow, and Blue. There are 2 special cards namely, the Skip (One of each color) and Draw 4 (4 cards). At the beginning of the game each user is dealt 7 cards, and the top card of the remaining deck is flipped over and set aside to begin the discard pile. 
+
+:exclamation: The game rules are as follows:
+Play one card matching the discard in color, number, or symbol
+Play a Wild Draw Four card, which can be played on any color/symbol/number and you will need to select a color.
+Draw the top card from the deck, then play it if possible
+Each user is only able to see their cards, and the top card on the discard pile. The user is also able to draw 1 card during their turn.
+The game is played by the two users and ends when a users finishes their cards.
