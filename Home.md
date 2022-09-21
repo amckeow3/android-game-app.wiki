@@ -1,4 +1,4 @@
-Welcome to the Group 2 Uno Card Game App Wiki!
+Welcome to the Group 2 Uno Card Game App Wiki! :black_joker:
 
 See the app mockup here: https://drive.google.com/file/d/1Ok0wrRx_QOrp9lePCBYwdDxSGWbwvHKx/view?usp=sharing
 See the app demo video here: 
